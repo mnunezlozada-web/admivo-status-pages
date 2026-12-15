@@ -182,7 +182,7 @@ window.addEventListener("error", function (e) {
       <p>Eugenio Narezo · Bodega en Quetzalcoatl 48, Col. Tlaxpana, Alcaldia Miguel Hidalgo</p>
     </div>
     <div class="stamp">
-      <div id="last-update">Actualizado: 4-dic-2026</div>
+      <div id="last-update">Actualizado: 15-dic-2026</div>
       <div style="margin-top:3px;">Editando como <b id="quien-soy">—</b> <a href="#" id="cambiar-quien" class="no-print">cambiar</a></div>
       <div id="quien-form" class="no-print"><input id="quien-input" type="text" maxlength="40" placeholder="Escribe tu nombre" autocomplete="name"><button class="btn" id="quien-ok" type="button">Guardar</button></div>
       <div id="sync-status" style="margin-top:3px;">Conectando...</div>
@@ -194,7 +194,7 @@ window.addEventListener("error", function (e) {
   </header>
 
   <div class="cards">
-    <div class="card"><div class="label">Fase</div><div class="value sm">Arranque: alineamiento en tramite</div><div class="sub">Alta del 12-nov-2026. Poder del propietario otorgado; el 01-dic se ingreso la solicitud de Constancia de Alineamiento y Numero Oficial (folio 01122026095). Faltan los documentos del predio.</div></div>
+    <div class="card"><div class="label">Fase</div><div class="value sm">Alineamiento rechazado el 14-dic; hay que volver a ingresarlo</div><div class="sub">La solicitud del 01-dic (folio 01122026095) se rechazo porque no acredita interes juridico (5). Ya se tienen la escritura, el poder y la boleta predial; falta el contrato (1) y regularizar el predial (6).</div></div>
     <div class="card"><div class="label">Proyecto</div><div class="value sm">Alrededor de 45 departamentos</div><div class="sub">Con Norma 26 (Servimet); primero se busca la licencia de demolicion</div></div>
     <div class="card"><div class="label">Pendientes</div><div class="value" id="pending-counter">—</div><div class="sub">por cerrar</div></div>
   </div>
@@ -205,7 +205,7 @@ window.addEventListener("error", function (e) {
     <table class="tabla-bloques" id="tabla-tramites">
       <thead><tr><th>Tramite</th><th>Instancia</th><th>Estado</th><th>Detalle</th></tr></thead>
       <tbody>
-        <tr><td>Constancia de Alineamiento y Numero Oficial</td><td>Alcaldia Miguel Hidalgo</td><td><span class="badge amber">En revision</span></td><td>Ingresada el 01-dic-2026 con el poder del propietario, folio 01122026095; en proceso de revision (#5).</td></tr>
+        <tr><td>Constancia de Alineamiento y Numero Oficial</td><td>Alcaldia Miguel Hidalgo</td><td><span class="badge red">Rechazada el 14-dic</span></td><td>Ingresada el 01-dic-2026, folio 01122026095. 14-dic: la Ventanilla Unica de Construccion la rechazo porque no acredita interes juridico; se averigua la causa y se vuelve a ingresar (#5).</td></tr>
 <tr><td>CUZUS / Norma 26</td><td>SPOTMET (Norma 26 por Servimet)</td><td><span class="badge gray">Sin iniciar</span></td><td>Definir si primero un CUZUS ordinario para la demolicion y la Norma 26 despues (#3).</td></tr>
 <tr><td>Declaratoria de Cumplimiento Ambiental (demolicion)</td><td>SEDEMA</td><td><span class="badge gray">Sin iniciar</span></td><td>Requisito de la licencia de demolicion (#4).</td></tr>
 <tr><td>Publicitacion vecinal y licencia de demolicion</td><td>Alcaldia Miguel Hidalgo</td><td><span class="badge gray">Sin iniciar</span></td><td>Despues del alineamiento y el CUZUS (#4).</td></tr>
@@ -262,20 +262,21 @@ window.addEventListener("error", function (e) {
     <button class="ver-mas no-print" id="acuerdos-mas" style="display:none"></button>
   </section>
 
-  <p style="font-size:11px;color:#bbb;text-align:center;margin-top:2rem;">Bodega Tlaxpana · Actualizado 4-dic-2026 · El cliente pregunto por el alineamiento el 3-dic (5) · Mauricio le paso a John el asunto de la demolicion (2-dic) · Quetzalcoatl 48, Col. Tlaxpana (Miguel Hidalgo); solicitud de Constancia de Alineamiento y Numero Oficial ingresada el 01-dic (folio 01122026095); faltan los documentos del predio</p>
+  <p style="font-size:11px;color:#bbb;text-align:center;margin-top:2rem;">Bodega Tlaxpana · Actualizado 15-dic-2026 · Quetzalcoatl 48, Col. Tlaxpana (Miguel Hidalgo) · La solicitud de Constancia de Alineamiento y Numero Oficial (folio 01122026095) se rechazo el 14-dic por no acreditar interes juridico (5) · Documentos del predio recibidos el 14-dic; falta el contrato (1) · Predial de 2026 vencido y a nombre de la duena anterior (6)</p>
 </div>
 
 <script>
 const items = [
-  { n:1, desc:"[DOCUMENTOS] Recibir de Eugenio Narezo la escritura, la boleta predial (direccion y cuenta catastral) y el contrato del terreno de Tlaxpana.", who:"Cliente", due:"", urgent:false, done:false, desde:"2026-11-11", tramite:"General", revisado: "2026-12-04" },
+  { n:1, desc: "[DOCUMENTOS] Recibir de Eugenio Narezo el contrato del terreno de Tlaxpana firmado el 10-nov. La escritura, la boleta predial, el poder otorgado y el croquis ya llegaron (14-dic) y estan archivados.", who:"Cliente", due:"", urgent:false, done:false, desde:"2026-11-11", tramite:"General", revisado: "2026-12-15" },
   { n:2, desc:"[PODER] Revisar y dar visto bueno al proyecto de poder que llego el 13-nov (Notaria 89 de Merida: poder general para pleitos y cobranzas y para actos de administracion, limitado al predio Quetzalcoatl 48, Col. Tlaxpana, a favor de tres apoderados indistintos, entre ellos Eugenio Narezo); recibir el poder otorgado e ingresar con el la solicitud de Constancia de Alineamiento y Numero Oficial.", who:"Mauricio / Cliente", due:"", urgent:false, done:true, desde:"2026-11-11", tramite:"Constancia de Alineamiento y Numero Oficial" },
   { n:3, desc:"[CUZUS] Definir si se tramita primero un CUZUS ordinario para integrar la demolicion y la Norma 26 (Servimet) despues. (cuando: se tenga el alineamiento)", who:"Mauricio", due:"", urgent:false, done:false, desde:"2026-11-11", tramite:"CUZUS / Norma 26", revisado: "2026-12-04" },
   { n:4, desc:"[DEMOLICION] Integrar la Declaratoria de Cumplimiento Ambiental y la solicitud de licencia de demolicion, con su publicitacion. (cuando: alineamiento y CUZUS)", who:"Mauricio", due:"", urgent:false, done:false, desde:"2026-11-11", tramite:"Publicitacion vecinal y licencia de demolicion", revisado: "2026-12-04" },
-  { n: 5, desc: "[ALINEAMIENTO] Dar seguimiento a la solicitud de Constancia de Alineamiento y Numero Oficial de Quetzalcoatl 48 (folio 01122026095, ingresada el 01-dic-2026, en proceso de revision) hasta recibir la constancia y mandarla para archivo. 03-dic (17:41): Eugenio Narezo le pregunto a Mauricio que le dijeron del alineamiento; sin respuesta en el chat al cierre.", who:"Cliente / Mauricio", due:"", urgent:true, done:false, desde:"2026-12-02", tramite:"Constancia de Alineamiento y Numero Oficial", who: "John / Mauricio" }
+  { n: 5, desc: "[ALINEAMIENTO] Averiguar en la Alcaldia Miguel Hidalgo por que se rechazo la solicitud de Constancia de Alineamiento y Numero Oficial de Quetzalcoatl 48 (folio 01122026095; aviso de la VUC del 14-dic, 18:34: no acredita interes juridico) y volver a ingresarla con lo que falte. Documentos disponibles: escritura 111,955 (14-jul-2009, inscrita en el folio real 9143405) a nombre del propietario, poder notarial 1,837 (19-nov-2026) y boleta predial. La boleta sigue a nombre de la duena anterior (6).", who: "John / Mauricio", due:"", urgent:true, done:false, desde:"2026-12-02", tramite:"Constancia de Alineamiento y Numero Oficial", who: "John / Mauricio", revisado: "2026-12-15" },
+  { n: 6, desc: "[PREDIAL] Pagar o acreditar el pago del predial de 2026 de la cuenta 030-215-15-000-1 (la boleta, con corte al 24-oct-2026, marca vencidos los bimestres 1 a 4, $13,013.44 cada uno) y actualizar en la Tesoreria el nombre del contribuyente: sigue a nombre de Raquel Barragan Ortiz y el propietario es Valerio Roberto Parboni Arquati Pironti desde 2009. La boleta trae 533 m2 de terreno y la escritura 513 m2.", who: "Cliente", due: "", urgent: false, done: false, desde: "2026-12-15", tramite: "Constancia de Alineamiento y Numero Oficial" }
 ];
 
 // VERSION: cambiar al añadir/eliminar ítems. Ya no borra lo del equipo (28-sep-2026): ver loadState.
-const VERSION = "2026-12-02a";
+const VERSION = "2026-12-15a";
 // Umbral para badge de "nuevos" (ítems con n >= este valor muestran badge destacado)
 const NEW_BADGE_N = 1;
 
